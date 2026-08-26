@@ -15,7 +15,7 @@ ________________________________________<br>
 • Copper straight-through and Serial DCE/DTE cables<br>
 ________________________________________<br>
 # Network Topology Diagram
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4ece45f3-5cc5-4cfa-955b-b0825962abf5" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f804b62c-c88e-457b-ad2d-31c9ac9f2676" />
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -70,13 +70,13 @@ ___<img width="1916" height="1073" alt="image" src="https://github.com/user-atta
 _____________________________________
 # Output (Attach Screenshots)
 • ipconfig /all and ipv6config /all output for both PCs.<br>
-<img width="948" height="1007" alt="image" src="https://github.com/user-attachments/assets/d33afc5c-1c1c-4575-a917-a3e0748aab08" />
+<img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/ae0e17e0-38c3-4d9d-85f4-7beafd172d38" />
 
 • Ping results for IPv4 and IPv6.<br>
-<img width="953" height="999" alt="image" src="https://github.com/user-attachments/assets/3e1806ef-acce-4bfd-bdb1-c61a89651bec" />
+<img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/49f5ca5f-7884-42e3-bc1b-1cfbfa5892ec" />
 
 • Traceroute results showing intermediate hops.<br>
-___<img width="1916" height="1073" alt="image" src="https://github.com/user-attachments/assets/3515ac11-4cf7-4944-9a96-14e5e3966b3a" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d234842f-3271-4224-b70e-c1b3459d534d" />
 _____________________________________
 # Result
 The dual-stack IPv4 and IPv6 addressing scheme was successfully verified. Both addressing types achieved full connectivity between PC1 and PC2 through multiple routers, confirming correct configuration and routing.
