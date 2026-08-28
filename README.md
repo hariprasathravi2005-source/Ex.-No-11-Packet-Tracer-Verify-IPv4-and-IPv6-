@@ -66,7 +66,6 @@ ________________________________________<br>
 <img width="953" height="999" alt="image" src="https://github.com/user-attachments/assets/3e1806ef-acce-4bfd-bdb1-c61a89651bec" />
 
 • Trace route confirms correct path through routers R1–R2–R3.<br>
-___<img width="1916" height="1073" alt="image" src="https://github.com/user-attachments/assets/44070899-f1bd-470b-ae36-5da3b71eabe4" />
 _____________________________________
 # Output (Attach Screenshots)
 • ipconfig /all and ipv6config /all output for both PCs.<br>
